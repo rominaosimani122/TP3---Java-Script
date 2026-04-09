@@ -1,0 +1,9 @@
+document.getElementById("btninicio").addEventListener("click",function(){
+    window.location.href="index.html";
+});
+document.getElementById("btnacerca").addEventListener("click",function(){
+    window.location.href="acerca.html";
+});
+document.getElementById("btnayuda").addEventListener("click",function(){
+    window.location.href="ayuda.html";
+});
